@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)",
+      "Bash(node:*)",
+      "Bash(grep -r datasource 'E:/Code V2/accountant-project/node_modules/prisma/dist' --include=*.d.ts -l)",
+      "Bash(xargs grep:*)",
+      "Bash(find 'E:/Code V2/accountant-project/node_modules/prisma' -name config*)",
+      "Bash(npx prisma:*)",
+      "Bash(taskkill /F /IM node.exe /T)"
+    ]
+  }
+}
